@@ -11,6 +11,8 @@
 > 链接末尾的 `sharecode` 是访问凭证，复制时请完整保留。  
 > 打开后需要自己接入一个模型 API Key；不会用到你在这里看到的任何密钥。
 
+![首页预览](./screenshots/01-home.png)
+
 ## 它能做什么
 
 - **一次拿到 24 条候选**：2 种场景（日常网聊 / SNS 社交媒体）× 4 种语气（朋友聊天 / 可爱撒娇 / 淡淡吐槽 / 礼貌自然）× 每格 3 条表达。
@@ -19,6 +21,8 @@
 - **自带协议、不自带 Key**：填自己的 Key 就能用，服务端不保存密钥。
 - **多协议兼容**：OpenAI Chat Completions / Responses、Google Gemini、Anthropic Messages。
 - **一键接入**：主流供应商预设好，粘贴 Key 即可开始。
+
+![生成结果示例：筛选一组，三种表达同时展示](./screenshots/02-results.png)
 
 ## 为什么做这个
 
